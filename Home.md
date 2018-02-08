@@ -52,3 +52,6 @@
 ### per create l'aletta in basso, ho ripreso la struttura della parte sottostante, l'ho estrusa e l'ho modellata dandole la forma della figura. 
 ![](https://github.com/ManuelVenturini/labmod17_ex2/blob/master/img/tutorial/Schermata%202018-01-03%20alle%2016.01.54.png)
 ### applicando il turbosmooth la modellazione del componente risulta conclusa.
+
+
+![](labmod17_ex2/img/tutorial/Schermata 2018-01-02 alle 13.51.47.png)
